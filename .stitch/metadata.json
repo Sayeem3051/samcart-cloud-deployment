@@ -1,0 +1,282 @@
+{
+  "project": {
+    "name": "SamCart",
+    "title": "SamCart",
+    "websiteType": "Premium modern e-commerce platform",
+    "status": "approved-local",
+    "projectId": null
+  },
+  "designSystem": {
+    "status": "approved-local",
+    "source": ".stitch/DESIGN.md",
+    "displayName": "SamCart Premium Commerce System",
+    "summary": {
+      "theme": "Light theme with dark accents",
+      "primaryAccent": {
+        "name": "Forest Accent",
+        "hex": "#1F4D3A",
+        "role": "Primary CTA, active states, focus rings"
+      },
+      "secondaryAccent": {
+        "name": "Soft Gold",
+        "hex": "#C8A96A",
+        "role": "Premium highlight, limited-time offers, editorial markers"
+      },
+      "background": {
+        "name": "Warm Canvas",
+        "hex": "#FAFAF8"
+      },
+      "surface": {
+        "name": "Pure Surface",
+        "hex": "#FFFFFF"
+      },
+      "text": {
+        "name": "Charcoal Ink",
+        "hex": "#1E1E1E"
+      },
+      "fonts": {
+        "display": "Geist",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono"
+      },
+      "roundness": "14px to 16px",
+      "style": [
+        "premium",
+        "modern",
+        "minimal",
+        "editorial",
+        "bold",
+        "trustworthy"
+      ]
+    },
+    "assetId": null,
+    "sourceScreen": null,
+    "screenInstanceId": null
+  },
+  "screens": [
+    {
+      "key": "home",
+      "title": "Home",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/01-home.md"
+    },
+    {
+      "key": "shop",
+      "title": "Shop",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/02-shop.md"
+    },
+    {
+      "key": "category",
+      "title": "Category Page",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/03-category-page.md"
+    },
+    {
+      "key": "product-details",
+      "title": "Product Details",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/04-product-details.md"
+    },
+    {
+      "key": "cart",
+      "title": "Shopping Cart",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/05-cart.md"
+    },
+    {
+      "key": "checkout",
+      "title": "Checkout",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/06-checkout.md"
+    },
+    {
+      "key": "user-account",
+      "title": "User Account",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/07-user-account.md"
+    },
+    {
+      "key": "wishlist",
+      "title": "Wishlist",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/08-wishlist.md"
+    },
+    {
+      "key": "order-tracking",
+      "title": "Order Tracking",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/09-order-tracking.md"
+    },
+    {
+      "key": "auth-login",
+      "title": "Login",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/auth/10-login.md"
+    },
+    {
+      "key": "auth-register",
+      "title": "Register",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/auth/11-register.md"
+    },
+    {
+      "key": "auth-forgot-password",
+      "title": "Forgot Password",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/auth/12-forgot-password.md"
+    },
+    {
+      "key": "auth-email-verification",
+      "title": "Email Verification",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/auth/13-email-verification.md"
+    },
+    {
+      "key": "admin-dashboard-overview",
+      "title": "Admin Dashboard Overview",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/14-admin-dashboard-overview.md"
+    },
+    {
+      "key": "admin-product-management",
+      "title": "Admin Product Management",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/15-admin-product-management.md"
+    },
+    {
+      "key": "admin-category-management",
+      "title": "Admin Category Management",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/16-admin-category-management.md"
+    },
+    {
+      "key": "admin-inventory-management",
+      "title": "Admin Inventory Management",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/17-admin-inventory-management.md"
+    },
+    {
+      "key": "admin-order-management",
+      "title": "Admin Order Management",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/18-admin-order-management.md"
+    },
+    {
+      "key": "admin-customer-management",
+      "title": "Admin Customer Management",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/19-admin-customer-management.md"
+    },
+    {
+      "key": "admin-sales-analytics",
+      "title": "Admin Sales Analytics",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/20-admin-sales-analytics.md"
+    },
+    {
+      "key": "admin-discount-coupon-management",
+      "title": "Admin Discount & Coupon Management",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/21-admin-discount-coupon-management.md"
+    },
+    {
+      "key": "admin-review-moderation",
+      "title": "Admin Review Moderation",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/22-admin-review-moderation.md"
+    },
+    {
+      "key": "admin-reports",
+      "title": "Admin Reports",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/admin/23-admin-reports.md"
+    },
+    {
+      "key": "utility-404",
+      "title": "404 Page",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/utility/24-404-page.md"
+    },
+    {
+      "key": "utility-empty-cart",
+      "title": "Empty Cart",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/utility/25-empty-cart.md"
+    },
+    {
+      "key": "utility-empty-wishlist",
+      "title": "Empty Wishlist",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/utility/26-empty-wishlist.md"
+    },
+    {
+      "key": "utility-no-search-results",
+      "title": "No Search Results",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/utility/27-no-search-results.md"
+    },
+    {
+      "key": "utility-maintenance",
+      "title": "Maintenance Page",
+      "status": "planned",
+      "deviceType": "DESKTOP",
+      "screenId": null,
+      "promptFile": ".stitch/prompts/utility/28-maintenance-page.md"
+    }
+  ]
+}

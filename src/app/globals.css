@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Premium theme tokens (light + dark) via CSS variables.
+  Dark mode is tuned to avoid flat pure-black surfaces and instead use
+  layered near-blacks with subtle chroma.
+*/
+
+:root {
+    --canvas: #fafaf8;
+    --surface: #ffffff;
+    --surface-2: #f6f5f1;
+
+    --ink: #1e1e1e;
+    --slate: #2f3a36;
+    --muted: #6f776f;
+
+    --line: #e7e5df;
+
+    --shadow: rgba(30, 30, 30, 0.08);
+
+    --glow-1: rgba(200, 169, 106, 0.18);
+    --glow-2: rgba(31, 77, 58, 0.12);
+}
+
+.dark {
+    /* canvas is a deep, slightly cool near-black; surfaces are layered */
+    --canvas: #07080b;
+    --surface: #0f1116;
+    --surface-2: #141823;
+
+    --ink: #f4f6fb;
+    --slate: #c4cad6;
+    --muted: #8c93a3;
+
+    --line: rgba(255, 255, 255, 0.08);
+
+    --shadow: rgba(0, 0, 0, 0.55);
+
+    /* restrained glows; avoid neon */
+    --glow-1: rgba(200, 169, 106, 0.1);
+    --glow-2: rgba(31, 77, 58, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: Geist, Satoshi, system-ui, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*
+  Theme-change animation: a subtle, premium crossfade. We keep this global
+  so the whole UI transitions together.
+*/
+html,
+body,
+header,
+main,
+section,
+footer {
+    transition:
+        background-color 260ms cubic-bezier(0.22, 1, 0.36, 1),
+        color 260ms cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@layer utilities {
+    .shell {
+        @apply mx-auto w-full max-w-shell px-5 md:px-8 xl:px-10;
+    }
+
+    .section-space {
+        @apply py-16 md:py-24 xl:py-28;
+    }
+
+    .eyebrow {
+        @apply text-xs font-medium uppercase tracking-[0.24em] text-muted;
+    }
+
+    .display-title {
+        @apply text-4xl font-medium leading-[0.95] tracking-[-0.04em] text-ink md:text-6xl xl:text-7xl;
+    }
+
+    .section-title {
+        @apply text-3xl font-medium tracking-[-0.04em] text-ink md:text-5xl;
+    }
+
+    .body-copy {
+        @apply text-base leading-7 text-slate md:text-lg;
+    }
+}
