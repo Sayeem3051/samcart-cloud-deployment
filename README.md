@@ -268,7 +268,8 @@ SamCart is deployed using a **production-style three-tier AWS architecture** des
 
 ### **Architecture Overview**
 
-![AWS Architecture Diagram - SamCart Three Tier Web Application](./AWS-Architecture.png)
+![Samcart Architecture](Samcart-Architecture.png)
+
 
 ### **Architecture Tiers**
 
